@@ -6,10 +6,12 @@
 
 `reagent` is a ClojureScript wrapper for [React](https://reactjs.org/).
 
+`rmwc` [is a wrapper](https://jamesmfriedman.github.io/rmwc) for the Offcial Google [Material Components for Web](https://github.com/material-components/material-components-web).
+
 ## Setup And Run
 #### Copy repository
 ```shell
-git clone https://github.com/jacekschae/shadow-reagent.git && cd shadow-reagent
+git clone https://gitlab.com/randall.mason/shadow-rmwc-reagent-example.git && cd shadow-rmwc-reagent-example
 ```
 
 #### Install dependencies
